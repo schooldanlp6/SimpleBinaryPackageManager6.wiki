@@ -1,0 +1,1 @@
+qfetch (pfetch) is the lightweight variant of neofetch
